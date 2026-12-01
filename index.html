@@ -109,8 +109,23 @@
 
     /* Hero */
     .hero {
-      padding: clamp(3rem, 6vw, 5rem) 0 2.5rem;
+      padding: clamp(2rem, 4vw, 3.5rem) 0 2.5rem;
       text-align: center;
+    }
+    .hero-banner {
+      max-width: 780px;
+      margin: 0 auto 1.75rem;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 24px 65px rgba(0, 0, 0, 0.55), 0 0 40px rgba(45, 212, 191, 0.12);
+      background: #050b14;
+    }
+    .hero-banner img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
     }
     .eyebrow {
       display: inline-flex;
@@ -301,7 +316,7 @@
   <header>
     <div class="container nav">
       <a href="#" class="brand">
-        <img src="assets/omsoft-logo.jpg" alt="Om Softworks emblem" width="40" height="40" />
+        <img src="assets/omsoft-favicon.png" alt="Om Softworks emblem" width="40" height="40" />
         <span>Om Softworks</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
@@ -316,6 +331,15 @@
 
   <main>
     <section class="hero container">
+      <div class="hero-banner">
+        <img
+          src="assets/omsoft-banner-4k.webp"
+          alt="Om Softworks cybernetic OM monogram banner"
+          fetchpriority="high"
+          width="3840"
+          height="2160"
+        />
+      </div>
       <div class="eyebrow">Om Softworks • Windows Security Without The Bloat</div>
       <h1>No Bloat. Zero Lag. <span class="accent">Full FPS.</span></h1>
       <p>
@@ -358,7 +382,7 @@
         <img
           src="assets/taskmgr-proof.png"
           alt="Side-by-side Windows Task Manager showing OmAV at 1.0% CPU and 93.2 MB RAM versus Windows Defender at 219.8 MB RAM"
-          fetchpriority="high"
+          loading="lazy"
           width="2048"
           height="1150"
         />
